@@ -1,56 +1,41 @@
-<img
-  align="right"
-  width="200"
-  style="border-radius: 8px;"
-  src="https://camo.githubusercontent.com/91cce068971f91be9134cc234cc2143ac1e5aaa8e9cf837add775ab1408ff15e/68747470733a2f2f692e6962622e636f2f464c6a44467750582f7475782e706e67"
-  alt="Lesano Tsuki - Snow Leopard Fursona"
-/>
+# 🐾 Lesano Tsuki
 
+**Snow Leopard • Developer • Linux Enthusiast**
 
+🇵🇹 Portugal · 🐆 Snow Leopard · ❄️ Arctic vibes
 
-<p align="left">
-  🐾 <b>Lesano Tsuki</b> — 🇵🇹 Portugal
-</p>
+* A little snow leopard exploring the digital world. *
 
-<p align="left">
-  ❄️ Snow leopard furry • 🐆 Furry as a <b>hobby</b><br>
-  🎨 Pixel art • soft colors • winter vibes<br>
-  💻 Programming for fun • 🤖 automation & Telegram bots
-</p>
+## 🐧 About Me
 
-<p align="left">
-  ❄️ ❄️ ❄️
-</p>
+Hewwo! I'm Lesano, a hobbyist developer from Portugal! :3
 
-<p align="left">
-  🐧❄️ <i>cozy vibes • pixel fluff • quiet rawr 🐾</i>
-</p>
+I enjoy programming, Linux, operating systems, mobile platforms and retro technology. I like experimenting with software, exploring how things work and bringing old technologies back to life.
 
-<h3 align="left">Programming 💻</h3>
+## 💻 Technologies
 
-<p align="left">
-  🐍 <b>Python</b> — intermediate <br>
-  🤖 Telegram bots • automation • small tools
-</p>
+- **Languages:** Python, C, Rust, Dart
+- **Platforms:** Linux, Windows, Android
+- **Tools & frameworks:** Flutter, Django, Git, APIs
+- **Interests:** Operating systems, low-level development, automation and mobile software
 
-<p align="left">
-  🐧 <b>Linux user</b> — daily <br>
-  My main environment for coding and tinkering ksks
-</p>
+## 🚀 Projects
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" />
-</div>
+- [NoctOS](https://github.com/Lesano/NoctOS) — Experimental operating system development.
+- [Tsuki Player](https://github.com/Lesano/Tsuki-Player) — Retro-inspired MP3 player for Android and desktop.
+- [Carris Mobile](https://github.com/Lesano/Carris-Mobile) — Unofficial Carris Metropolitana app for Windows 10 Mobile.
+- [Purble Place W10M](https://github.com/Lesano/purble-place-W10M) — Purble Place port for Windows 10 Mobile.
+- [EDK2 MSM Platina](https://github.com/Lesano/edk2-msm-platina) — UEFI firmware experimentation for Qualcomm platforms.
+- [Dell ControlVault2](https://github.com/Lesano/dell-controlvault2-fingerprint-linux) — Linux fingerprint driver research.
 
-<hr>
+Some other projects are private, experimental or still under development. :3
 
-<p align="left">
-  🐾 Thanks for stopping by. <br>
-  This profile is a mix of code, hobbies, and cozy winter vibes ❄️
-</p>
+## ❄️ Beyond Code
 
-<p align="left">
-  <i>quiet rawr • cold code • cozy fluff 🐧🐆</i>
+Retro gaming, furry art, snow leopards, old computers and cozy winter nights.
+
+---
+
+<p align="center">
+  <i>Stay fluffy, stay curious! :3</i> 🐾
 </p>
